@@ -1,0 +1,13 @@
+{
+  "name": "muna-web",
+  "version": "1.0.0",
+  "description": "Web del Museo Nacional del Ecuador (MuNa)",
+  "scripts": {
+    "vendor": "node -e \"require('fs').mkdirSync('js/vendor',{recursive:true});require('fs').copyFileSync('node_modules/animejs/dist/bundles/anime.esm.min.js','js/vendor/anime.esm.min.js')\"",
+    "postinstall": "npm run vendor"
+  },
+  "dependencies": {
+    "animejs": "^5.0.0"
+  },
+  "private": true
+}

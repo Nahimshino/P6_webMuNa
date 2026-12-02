@@ -1,0 +1,458 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MuNa · Museo Nacional del Ecuador</title>
+  <meta name="description" content="El nuevo Museo Nacional del Ecuador abre en 2029. Cuatro épocas, un mismo origen: originaria, colonial, republicana y moderna.">
+  <meta name="theme-color" content="#000000">
+  <meta property="og:title" content="MuNa · Museo Nacional del Ecuador">
+  <meta property="og:description" content="Nuevas paredes, nuevas historias, el mismo origen. Abrimos en 2029.">
+  <meta property="og:image" content="assets/img/mock-columnas.jpg">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght@300..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>
+    // Estados iniciales de animación solo si hay JS y no se pidió reducir movimiento
+    if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      var html = document.documentElement;
+      html.classList.add('anim');
+      // Si el módulo de animación no carga, se muestra todo igualmente
+      setTimeout(function () { if (!window.__munaReady) html.classList.remove('anim'); }, 2500);
+    }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <header class="nav">
+    <div class="nav__inner">
+      <a class="brand" href="#top" aria-label="MuNa, Museo Nacional del Ecuador — inicio">
+        <svg class="brand__m" viewBox="0 0 409 620" aria-hidden="true"><path d="M0 0L204 264L409 0V298H0Z"/><path d="M204 321H409V620Z"/></svg>
+        <span class="brand__name">MuNa</span>
+      </a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="menu">
+        <span class="nav__toggle-bars" aria-hidden="true"></span>
+        <span class="sr-only">Abrir menú</span>
+      </button>
+      <nav class="nav__menu" id="menu" aria-label="Principal">
+        <ul class="nav__links">
+          <li><a href="#epocas">Épocas</a></li>
+          <li><a href="#coleccion">Colección</a></li>
+          <li><a href="#marca">En la ciudad</a></li>
+          <li><a href="#novedades">2029</a></li>
+        </ul>
+        <a class="btn btn--light btn--sm" href="#novedades">Recibir novedades</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+
+    <!-- ============ HERO · negro ============ -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <svg class="hero__bars" viewBox="0 0 464 130" preserveAspectRatio="none" aria-hidden="true">
+        <rect x="0" y="0" width="24" height="96" fill="var(--verde)"/>
+        <rect x="40" y="0" width="24" height="52" fill="var(--amarillo)"/>
+        <rect x="80" y="0" width="24" height="118" fill="var(--violeta)"/>
+        <rect x="120" y="0" width="24" height="70" fill="var(--amarillo)"/>
+        <rect x="160" y="0" width="24" height="130" fill="var(--rojo)"/>
+        <rect x="200" y="0" width="24" height="40" fill="var(--verde)"/>
+        <rect x="240" y="0" width="24" height="108" fill="var(--violeta)"/>
+        <rect x="280" y="0" width="24" height="84" fill="var(--rojo)"/>
+        <rect x="320" y="0" width="24" height="58" fill="var(--amarillo)"/>
+        <rect x="360" y="0" width="24" height="124" fill="var(--violeta)"/>
+        <rect x="400" y="0" width="24" height="76" fill="var(--verde)"/>
+        <rect x="440" y="0" width="24" height="100" fill="var(--rojo)"/>
+      </svg>
+      <div class="container hero__grid">
+        <div class="hero__brand">
+          <h1 class="hero__lockup" id="hero-title">
+            <svg class="hero__m" viewBox="0 0 409 620" aria-hidden="true">
+              <path class="hero__m-top" d="M0 0L204 264L409 0V298H0Z"/>
+              <path class="hero__m-bottom" d="M204 321H409V620Z"/>
+            </svg>
+            <span class="hero__words">
+              <span class="hero__word" aria-hidden="true"><span class="ch">M</span><span class="ch">u</span><span class="ch">N</span><span class="ch">a</span></span>
+              <span class="hero__sub" aria-hidden="true">Museo Nacional<br>del Ecuador <span class="hero__dashes"><i></i><i></i><i></i></span></span>
+              <span class="sr-only">MuNa, Museo Nacional del Ecuador</span>
+            </span>
+          </h1>
+          <div class="rotator">
+            <p class="rotator__phrase" style="--c:var(--amarillo)"><span class="line"><span class="line__in">Nuevas paredes,</span></span><span class="line"><span class="line__in">nuevas historias,</span></span><span class="line"><span class="line__in">el mismo origen.</span></span></p>
+            <p class="rotator__phrase" style="--c:var(--violeta)" hidden><span class="line"><span class="line__in">Cuatro épocas,</span></span><span class="line"><span class="line__in">un solo</span></span><span class="line"><span class="line__in">recorrido.</span></span></p>
+            <p class="rotator__phrase" style="--c:var(--rojo)" hidden><span class="line"><span class="line__in">Del barro y el oro</span></span><span class="line"><span class="line__in">a la ciudad</span></span><span class="line"><span class="line__in">de hoy.</span></span></p>
+            <p class="rotator__phrase" style="--c:var(--verde)" hidden><span class="line"><span class="line__in">Abrimos</span></span><span class="line"><span class="line__in">en Quito</span></span><span class="line"><span class="line__in">en 2029.</span></span></p>
+          </div>
+          <div class="hero__ctas">
+            <a class="btn btn--light" href="#novedades">Recibir novedades</a>
+            <a class="btn btn--ghost-light" href="#epocas">Recorrer las épocas</a>
+          </div>
+        </div>
+
+        <div class="hero__pieces" role="group" aria-label="Piezas destacadas. Elige una para verla al centro">
+          <button class="hp" type="button" data-slot="center" data-name="Máscara solar" data-kind="Orfebrería" aria-current="true" aria-label="Máscara solar, pieza al centro">
+            <img class="float" src="assets/img/pieza4.webp" alt="" width="487" height="431" fetchpriority="high">
+          </button>
+          <button class="hp" type="button" data-slot="left" data-name="Figura sedente" data-kind="Cerámica" aria-label="Ver la figura sedente al centro">
+            <img class="float" src="assets/img/pieza2.webp" alt="" width="276" height="387">
+          </button>
+          <button class="hp" type="button" data-slot="right" data-name="Máscara de oro" data-kind="Orfebrería" aria-label="Ver la máscara de oro al centro">
+            <img class="float" src="assets/img/pieza7.webp" alt="" width="299" height="244">
+          </button>
+          <p class="hero__caption" aria-live="polite"><span class="line"><span class="line__in"><strong>Máscara solar</strong> Orfebrería</span></span></p>
+        </div>
+      </div>
+      <p class="hero__note container">Abre en Quito en 2029</p>
+    </section>
+
+    <!-- ============ FRANJA · barras como en las banderolas ============ -->
+    <div class="band" aria-hidden="true">
+      <svg class="band__svg" viewBox="0 0 1440 200" preserveAspectRatio="xMidYMid slice">
+        <polygon points="0,0 34,0 74,200 40,200" fill="var(--verde)"/>
+        <polygon points="40,0 74,0 34,200 0,200" fill="var(--violeta)"/>
+        <polygon points="92,0 126,0 126,200 92,200" fill="var(--rojo)"/>
+        <polygon points="144,0 178,0 200,200 166,200" fill="var(--amarillo)"/>
+        <polygon points="246,0 280,0 320,200 286,200" fill="var(--verde)"/>
+        <polygon points="286,0 320,0 280,200 246,200" fill="var(--violeta)"/>
+        <polygon points="360,0 394,0 372,200 338,200" fill="var(--rojo)"/>
+        <polygon points="412,0 446,0 446,200 412,200" fill="var(--amarillo)"/>
+        <polygon points="492,0 526,0 566,200 532,200" fill="var(--verde)"/>
+        <polygon points="532,0 566,0 526,200 492,200" fill="var(--violeta)"/>
+        <polygon points="584,0 618,0 640,200 606,200" fill="var(--rojo)"/>
+        <polygon points="658,0 692,0 692,200 658,200" fill="var(--amarillo)"/>
+        <polygon points="710,0 744,0 784,200 750,200" fill="var(--verde)"/>
+        <polygon points="750,0 784,0 744,200 710,200" fill="var(--violeta)"/>
+        <polygon points="852,0 886,0 864,200 830,200" fill="var(--rojo)"/>
+        <polygon points="904,0 938,0 938,200 904,200" fill="var(--amarillo)"/>
+        <polygon points="956,0 990,0 1030,200 996,200" fill="var(--verde)"/>
+        <polygon points="996,0 1030,0 990,200 956,200" fill="var(--violeta)"/>
+        <polygon points="1048,0 1082,0 1104,200 1070,200" fill="var(--rojo)"/>
+        <polygon points="1150,0 1184,0 1184,200 1150,200" fill="var(--amarillo)"/>
+        <polygon points="1202,0 1236,0 1276,200 1242,200" fill="var(--verde)"/>
+        <polygon points="1242,0 1276,0 1236,200 1202,200" fill="var(--violeta)"/>
+        <polygon points="1316,0 1350,0 1328,200 1294,200" fill="var(--rojo)"/>
+        <polygon points="1368,0 1402,0 1402,200 1368,200" fill="var(--amarillo)"/>
+      </svg>
+    </div>
+
+    <!-- ============ MANIFIESTO · blanco con letras rojas ============ -->
+    <section class="manifesto" aria-label="Sobre el nuevo MuNa">
+      <div class="container">
+        <p class="manifesto__text split-words">Un museo que deja atrás la solemnidad para volverse punto de encuentro: urbano, accesible y vivo, donde las nuevas generaciones habitan la cultura y hacen suya la historia del país.</p>
+        <dl class="facts">
+          <div><dt data-count="4" data-from="0">4</dt><dd>épocas en un solo recorrido</dd></div>
+          <div><dt data-count="2029" data-from="2000">2029</dt><dd>apertura de la nueva sede</dd></div>
+          <div><dt>Quito</dt><dd>en el corazón de la ciudad</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ============ ÉPOCAS ============ -->
+    <section class="epocas" id="epocas" aria-labelledby="epocas-title">
+      <div class="epocas__intro">
+        <div class="container epocas__intro-grid">
+          <h2 class="h-xl" id="epocas-title">Cuatro épocas,<br>un mismo origen</h2>
+          <div class="epocas__key">
+            <p>Cada época tiene una forma, un color y su propia exposición inaugural. Los encontrarás en las salas, en la señalética y en la ciudad.</p>
+            <ul class="key" aria-label="Ir a una época">
+              <li><a href="#originaria" style="--c:var(--amarillo)"><span class="key__dot"></span>Originaria</a></li>
+              <li><a href="#colonial" style="--c:var(--violeta)"><span class="key__dot"></span>Colonial</a></li>
+              <li><a href="#republicana" style="--c:var(--rojo)"><span class="key__dot"></span>Republicana</a></li>
+              <li><a href="#moderna" style="--c:var(--verde)"><span class="key__dot"></span>Moderna</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="stack">
+        <!-- 01 · Originaria · amarillo / negro -->
+        <article class="era era--originaria" id="originaria" aria-labelledby="t-originaria">
+          <div class="container era__grid">
+            <header class="era__head">
+              <p class="era__num" aria-hidden="true">01</p>
+              <h3 class="era__name" id="t-originaria">Originaria</h3>
+              <p class="era__period">Hasta el siglo XVI</p>
+            </header>
+            <div class="glyph" style="aspect-ratio:462/601" aria-hidden="true">
+              <span class="glyph__frag" style="left:0%;top:0%;width:73.81%;height:94.01%;-webkit-mask-image:url(assets/icons/originaria-1.png);mask-image:url(assets/icons/originaria-1.png)" data-from="-1"></span>
+              <span class="glyph__frag" style="left:29.87%;top:22.795%;width:70.13%;height:77.205%;-webkit-mask-image:url(assets/icons/originaria-2.png);mask-image:url(assets/icons/originaria-2.png)" data-from="1"></span>
+            </div>
+            <div class="era__body">
+              <p class="era__desc">Cerámica, orfebrería y textiles de los pueblos que habitaron la costa, la sierra y la Amazonía. El origen de todo lo que viene después.</p>
+              <div class="expo">
+                <p class="expo__kicker">Exposición inaugural</p>
+                <p class="expo__title">Sol de Oro</p>
+                <p class="expo__desc">Máscara ritual o tocado del 400&nbsp;a.&nbsp;C. y el 400&nbsp;d.&nbsp;C.</p>
+                <p class="expo__tag">Prehispánica</p>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- 02 · Colonial · violeta / blanco -->
+        <article class="era era--colonial" id="colonial" aria-labelledby="t-colonial">
+          <div class="container era__grid">
+            <header class="era__head">
+              <p class="era__num" aria-hidden="true">02</p>
+              <h3 class="era__name" id="t-colonial">Colonial</h3>
+              <p class="era__period">Siglos XVI al XIX</p>
+            </header>
+            <div class="glyph" style="aspect-ratio:664/601" aria-hidden="true">
+              <span class="glyph__frag" style="left:0%;top:0%;width:70.482%;height:100%;-webkit-mask-image:url(assets/icons/colonial-1.png);mask-image:url(assets/icons/colonial-1.png)" data-from="-1"></span>
+              <span class="glyph__frag" style="left:66.265%;top:39.268%;width:33.735%;height:42.097%;-webkit-mask-image:url(assets/icons/colonial-2.png);mask-image:url(assets/icons/colonial-2.png)" data-from="1"></span>
+            </div>
+            <div class="era__body">
+              <p class="era__desc">La Escuela Quiteña en pintura y escultura: talleres, devociones y el mestizaje de formas que dio identidad al arte de Quito.</p>
+              <div class="expo">
+                <p class="expo__kicker">Exposición inaugural</p>
+                <p class="expo__title">Divina Pastora</p>
+                <p class="expo__desc">Pintada entre 1800 y 1824.</p>
+                <p class="expo__tag">Galería de Pinturas</p>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- 03 · Republicana · blanco / rojo -->
+        <article class="era era--republicana" id="republicana" aria-labelledby="t-republicana">
+          <div class="container era__grid">
+            <header class="era__head">
+              <p class="era__num" aria-hidden="true">03</p>
+              <h3 class="era__name" id="t-republicana">Republicana</h3>
+              <p class="era__period">Siglo XIX</p>
+            </header>
+            <div class="glyph" style="aspect-ratio:632/595" aria-hidden="true">
+              <span class="glyph__frag" style="left:0%;top:0%;width:82.753%;height:80.672%;-webkit-mask-image:url(assets/icons/republicana-1.png);mask-image:url(assets/icons/republicana-1.png)" data-from="-1"></span>
+              <span class="glyph__frag" style="left:34.019%;top:64.874%;width:65.981%;height:35.126%;-webkit-mask-image:url(assets/icons/republicana-2.png);mask-image:url(assets/icons/republicana-2.png)" data-from="1"></span>
+            </div>
+            <div class="era__body">
+              <p class="era__desc">La construcción del país en objetos: documentos, retratos y las primeras monedas que llevaron el nombre del Ecuador.</p>
+              <div class="expo">
+                <p class="expo__kicker">Exposición inaugural</p>
+                <p class="expo__title">Monedas</p>
+                <p class="expo__desc">Primeras acuñaciones nacionales del sucre.</p>
+                <p class="expo__tag">Antigua Moneda</p>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- 04 · Moderna · verde / negro -->
+        <article class="era era--moderna" id="moderna" aria-labelledby="t-moderna">
+          <div class="container era__grid">
+            <header class="era__head">
+              <p class="era__num" aria-hidden="true">04</p>
+              <h3 class="era__name" id="t-moderna">Moderna</h3>
+              <p class="era__period">Siglo XX a hoy</p>
+            </header>
+            <div class="glyph" style="aspect-ratio:661/595" aria-hidden="true">
+              <span class="glyph__frag" style="left:0%;top:0%;width:80.787%;height:100%;-webkit-mask-image:url(assets/icons/moderna-1.png);mask-image:url(assets/icons/moderna-1.png)" data-from="-1"></span>
+              <span class="glyph__frag" style="left:53.707%;top:22.017%;width:46.293%;height:62.521%;-webkit-mask-image:url(assets/icons/moderna-2.png);mask-image:url(assets/icons/moderna-2.png)" data-from="1"></span>
+            </div>
+            <div class="era__body">
+              <p class="era__desc">Del realismo social al arte contemporáneo: artistas que miraron al país de frente y lo contaron con una voz propia.</p>
+              <div class="expo">
+                <p class="expo__kicker">Exposición inaugural</p>
+                <p class="expo__title">La Huida</p>
+                <p class="expo__desc">Realizada por la artista ecuatoriana Piedad Paredes.</p>
+                <p class="expo__tag">Realismo Social</p>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ COLECCIÓN · negro, piezas flotando ============ -->
+    <section class="coleccion" id="coleccion" aria-labelledby="col-title">
+      <svg class="coleccion__bars" viewBox="0 0 1414 180" preserveAspectRatio="xMidYMin slice" aria-hidden="true">
+        <rect x="0" y="0" width="34" height="120" fill="var(--verde)"/>
+        <rect x="60" y="0" width="34" height="60" fill="var(--amarillo)"/>
+        <rect x="120" y="0" width="34" height="170" fill="var(--violeta)"/>
+        <rect x="180" y="0" width="34" height="90" fill="var(--amarillo)"/>
+        <rect x="240" y="0" width="34" height="140" fill="var(--rojo)"/>
+        <rect x="300" y="0" width="34" height="40" fill="var(--verde)"/>
+        <rect x="360" y="0" width="34" height="180" fill="var(--violeta)"/>
+        <rect x="420" y="0" width="34" height="110" fill="var(--rojo)"/>
+        <rect x="480" y="0" width="34" height="70" fill="var(--amarillo)"/>
+        <rect x="540" y="0" width="34" height="150" fill="var(--violeta)"/>
+        <rect x="600" y="0" width="34" height="95" fill="var(--verde)"/>
+        <rect x="660" y="0" width="34" height="130" fill="var(--rojo)"/>
+        <rect x="720" y="0" width="34" height="55" fill="var(--verde)"/>
+        <rect x="780" y="0" width="34" height="175" fill="var(--amarillo)"/>
+        <rect x="840" y="0" width="34" height="85" fill="var(--violeta)"/>
+        <rect x="900" y="0" width="34" height="120" fill="var(--amarillo)"/>
+        <rect x="960" y="0" width="34" height="65" fill="var(--rojo)"/>
+        <rect x="1020" y="0" width="34" height="160" fill="var(--verde)"/>
+        <rect x="1080" y="0" width="34" height="100" fill="var(--violeta)"/>
+        <rect x="1140" y="0" width="34" height="140" fill="var(--rojo)"/>
+        <rect x="1200" y="0" width="34" height="45" fill="var(--amarillo)"/>
+        <rect x="1260" y="0" width="34" height="170" fill="var(--violeta)"/>
+        <rect x="1320" y="0" width="34" height="80" fill="var(--verde)"/>
+        <rect x="1380" y="0" width="34" height="125" fill="var(--rojo)"/>
+      </svg>
+      <div class="container">
+        <header class="coleccion__head">
+          <h2 class="h-xl" id="col-title">Barro, oro<br>y piedra</h2>
+          <p class="coleccion__intro">Piezas de la colección originaria que llegan al nuevo edificio. Mueve el cursor y se moverán contigo.</p>
+        </header>
+
+        <ul class="stage">
+          <li class="pc" style="--x:2%;--y:2%;--w:30%" data-depth="1.4">
+            <figure><img class="float" src="assets/img/pieza4.webp" alt="Máscara solar de oro con rayos ondulados" width="487" height="431" loading="lazy" decoding="async"><figcaption>Máscara solar<span>Orfebrería</span></figcaption></figure>
+          </li>
+          <li class="pc" style="--x:38%;--y:0%;--w:15%" data-depth="0.8">
+            <figure><img class="float" src="assets/img/pieza2.webp" alt="Figura de cerámica sentada con las piernas cruzadas" width="276" height="387" loading="lazy" decoding="async"><figcaption>Figura sedente<span>Cerámica</span></figcaption></figure>
+          </li>
+          <li class="pc" style="--x:62%;--y:6%;--w:17%" data-depth="1.2">
+            <figure><img class="float" src="assets/img/pieza5.webp" alt="Figura de cerámica de pie con tocado" width="333" height="418" loading="lazy" decoding="async"><figcaption>Figura de pie<span>Cerámica</span></figcaption></figure>
+          </li>
+          <li class="pc" style="--x:87%;--y:2%;--w:9%" data-depth="0.6">
+            <figure><img class="float" src="assets/img/pieza6.webp" alt="Figura alargada de cerámica con tocado" width="145" height="417" loading="lazy" decoding="async"><figcaption>Figura con tocado<span>Cerámica</span></figcaption></figure>
+          </li>
+          <li class="pc" style="--x:30%;--y:56%;--w:28%" data-depth="1">
+            <figure><img class="float" src="assets/img/pieza1.webp" alt="Vasija zoomorfa de cerámica con forma de reptil" width="348" height="177" loading="lazy" decoding="async"><figcaption>Vasija zoomorfa<span>Cerámica</span></figcaption></figure>
+          </li>
+          <li class="pc" style="--x:4%;--y:60%;--w:17%" data-depth="0.7">
+            <figure><img class="float" src="assets/img/pieza7.webp" alt="Máscara funeraria de oro" width="299" height="244" loading="lazy" decoding="async"><figcaption>Máscara de oro<span>Orfebrería</span></figcaption></figure>
+          </li>
+          <li class="pc" style="--x:64%;--y:54%;--w:12%" data-depth="1.3">
+            <figure><img class="float" src="assets/img/pieza8.webp" alt="Figura sedente de cerámica con orejeras" width="161" height="263" loading="lazy" decoding="async"><figcaption>Figura con orejeras<span>Cerámica</span></figcaption></figure>
+          </li>
+          <li class="pc" style="--x:84%;--y:58%;--w:9%" data-depth="0.9">
+            <figure><img class="float" src="assets/img/pieza3.webp" alt="Figura de cerámica con gorro" width="134" height="283" loading="lazy" decoding="async"><figcaption>Figura con gorro<span>Cerámica</span></figcaption></figure>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ MARQUESINA · violeta ============ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span class="marquee__item">Nuevas paredes</span><svg viewBox="0 0 409 620"><path d="M0 0L204 264L409 0V298H0Z"/><path d="M204 321H409V620Z"/></svg>
+        <span class="marquee__item">nuevas historias</span><svg viewBox="0 0 409 620"><path d="M0 0L204 264L409 0V298H0Z"/><path d="M204 321H409V620Z"/></svg>
+        <span class="marquee__item">el mismo origen</span><svg viewBox="0 0 409 620"><path d="M0 0L204 264L409 0V298H0Z"/><path d="M204 321H409V620Z"/></svg>
+        <span class="marquee__item">Nuevas paredes</span><svg viewBox="0 0 409 620"><path d="M0 0L204 264L409 0V298H0Z"/><path d="M204 321H409V620Z"/></svg>
+        <span class="marquee__item">nuevas historias</span><svg viewBox="0 0 409 620"><path d="M0 0L204 264L409 0V298H0Z"/><path d="M204 321H409V620Z"/></svg>
+        <span class="marquee__item">el mismo origen</span><svg viewBox="0 0 409 620"><path d="M0 0L204 264L409 0V298H0Z"/><path d="M204 321H409V620Z"/></svg>
+      </div>
+    </div>
+
+    <!-- ============ EN LA CIUDAD · blanco ============ -->
+    <section class="ciudad" id="marca" aria-labelledby="marca-title">
+      <div class="container">
+        <header class="ciudad__head">
+          <h2 class="h-xl" id="marca-title">El museo<br>sale a la calle</h2>
+          <p class="ciudad__intro">Mientras se construye la nueva sede, las franjas de color del MuNa ya están en la fachada, la obra, el transporte y las estaciones de la ciudad.</p>
+        </header>
+        <svg class="slants" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+          <polygon points="0,0 34,0 44,120 10,120"           fill="var(--verde)"/>
+          <polygon points="56,0 90,0 80,120 46,120"          fill="var(--violeta)"/>
+          <polygon points="150,0 184,0 184,120 150,120"      fill="var(--rojo)"/>
+          <polygon points="214,0 248,0 268,120 234,120"      fill="var(--violeta)"/>
+          <polygon points="262,0 296,0 276,120 242,120"      fill="var(--verde)"/>
+          <polygon points="330,0 364,0 364,120 330,120"      fill="var(--amarillo)"/>
+          <polygon points="420,0 454,0 474,120 440,120"      fill="var(--violeta)"/>
+          <polygon points="500,0 534,0 524,120 490,120"      fill="var(--rojo)"/>
+          <polygon points="590,0 624,0 624,120 590,120"      fill="var(--verde)"/>
+          <polygon points="660,0 694,0 714,120 680,120"      fill="var(--amarillo)"/>
+          <polygon points="700,0 734,0 714,120 680,120"      fill="var(--violeta)"/>
+          <polygon points="790,0 824,0 824,120 790,120"      fill="var(--rojo)"/>
+          <polygon points="860,0 894,0 914,120 880,120"      fill="var(--verde)"/>
+          <polygon points="944,0 978,0 958,120 924,120"      fill="var(--amarillo)"/>
+          <polygon points="1030,0 1064,0 1064,120 1030,120"  fill="var(--violeta)"/>
+          <polygon points="1100,0 1134,0 1154,120 1120,120"  fill="var(--rojo)"/>
+          <polygon points="1140,0 1174,0 1154,120 1120,120"  fill="var(--verde)"/>
+          <polygon points="1230,0 1264,0 1264,120 1230,120"  fill="var(--amarillo)"/>
+          <polygon points="1300,0 1334,0 1354,120 1320,120"  fill="var(--violeta)"/>
+          <polygon points="1380,0 1414,0 1404,120 1370,120"  fill="var(--rojo)"/>
+        </svg>
+        <ul class="gallery">
+          <li class="gallery__item g-a"><button type="button" data-lightbox="assets/img/mock-columnas.jpg" data-alt="Banderolas del MuNa en una fachada de columnas"><picture><source srcset="assets/img/mock-columnas.webp" type="image/webp"><img src="assets/img/mock-columnas.jpg" alt="Banderolas del MuNa entre columnas de una fachada neoclásica" width="2000" height="1333" loading="lazy" decoding="async"></picture></button></li>
+          <li class="gallery__item g-b"><button type="button" data-lightbox="assets/img/mock-parada.jpg" data-alt="Póster en una parada de bus"><picture><source srcset="assets/img/mock-parada.webp" type="image/webp"><img src="assets/img/mock-parada.jpg" alt="Póster del MuNa iluminado en una parada de bus de noche" width="1400" height="1867" loading="lazy" decoding="async"></picture></button></li>
+          <li class="gallery__item g-c"><button type="button" data-lightbox="assets/img/mock-mural.jpg" data-alt="Valla de obra del MuNa 2029"><picture><source srcset="assets/img/mock-mural.webp" type="image/webp"><img src="assets/img/mock-mural.jpg" alt="Valla de construcción con el logo del MuNa, franjas de color y el año 2029" width="2000" height="1500" loading="lazy" decoding="async"></picture></button></li>
+          <li class="gallery__item g-d"><button type="button" data-lightbox="assets/img/mock-banners-colgados.jpg" data-alt="Banderolas colgadas en un hall"><picture><source srcset="assets/img/mock-banners-colgados.webp" type="image/webp"><img src="assets/img/mock-banners-colgados.jpg" alt="Dos banderolas con franjas de color colgadas en un hall oscuro" width="1800" height="1200" loading="lazy" decoding="async"></picture></button></li>
+          <li class="gallery__item g-e"><button type="button" data-lightbox="assets/img/mock-banner-individual.jpg" data-alt="Banderola individual del MuNa"><picture><source srcset="assets/img/mock-banner-individual.webp" type="image/webp"><img src="assets/img/mock-banner-individual.jpg" alt="Banderola vertical con el logo y el nombre del museo" width="1800" height="1200" loading="lazy" decoding="async"></picture></button></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ 2029 · rojo con letras negras ============ -->
+    <section class="launch" id="novedades" aria-labelledby="launch-title">
+      <div class="container launch__grid">
+        <div class="launch__text">
+          <h2 class="launch__title" id="launch-title">Abrimos en <span class="launch__year" data-count="2029" data-from="2020">2029</span></h2>
+          <p class="launch__lead">Déjanos tu correo y te contaremos cuándo abren las puertas, las primeras exposiciones y cómo visitar la obra.</p>
+          <form class="signup" novalidate>
+            <label class="signup__label" for="email">Correo electrónico</label>
+            <div class="signup__row">
+              <input class="signup__input" id="email" name="email" type="email" autocomplete="email" inputmode="email" placeholder="nombre@correo.com" required aria-describedby="email-msg">
+              <button class="btn btn--dark" type="submit">Recibir novedades</button>
+            </div>
+            <p class="signup__msg" id="email-msg" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+        <div class="launch__media">
+          <video class="launch__video" autoplay muted loop playsinline preload="metadata" poster="assets/video/muna-intro-poster.jpg" aria-hidden="true">
+            <source src="assets/video/muna-intro.mp4" type="video/mp4">
+          </video>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__lines" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+    <div class="container">
+      <div class="footer__top">
+        <a class="footer__logo" href="#top" aria-label="Volver al inicio">
+          <img src="assets/img/logo-muna-blanco.png" alt="MuNa, Museo Nacional del Ecuador" width="1052" height="621" loading="lazy">
+        </a>
+        <nav class="footer__cols" aria-label="Pie de página">
+          <div>
+            <h2 class="footer__h">Museo</h2>
+            <ul>
+              <li><a href="#epocas">Épocas</a></li>
+              <li><a href="#coleccion">Colección</a></li>
+              <li><a href="#marca">En la ciudad</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2 class="footer__h">Exposiciones</h2>
+            <ul>
+              <li><a href="#originaria">Sol de Oro</a></li>
+              <li><a href="#colonial">Divina Pastora</a></li>
+              <li><a href="#republicana">Monedas</a></li>
+              <li><a href="#moderna">La Huida</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2 class="footer__h">Contacto</h2>
+            <ul>
+              <li>Quito, Ecuador</li>
+              <li><a href="#novedades">Recibir novedades</a></li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+      <div class="footer__partners">
+        <picture><source srcset="assets/img/logos-footer.webp" type="image/webp"><img src="assets/img/logos-footer.png" alt="Con el apoyo de El Nuevo Ecuador, Ministerio de Cultura y Patrimonio, Municipio de Quito, Museo Nacional del Prado, Museo Reina Sofía y Museo Nacional de Qatar" width="2400" height="217" loading="lazy" decoding="async"></picture>
+      </div>
+      <div class="footer__bottom">
+        <p>Propuesta de identidad visual para el Museo Nacional del Ecuador.</p>
+        <a href="#top">Volver arriba</a>
+      </div>
+    </div>
+  </footer>
+
+  <dialog class="lightbox" aria-label="Imagen ampliada">
+    <form method="dialog"><button class="lightbox__close" type="submit" aria-label="Cerrar imagen">Cerrar</button></form>
+    <img class="lightbox__img" alt="">
+  </dialog>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
